@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Piia Nook</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <section class="panel">
+      <div class="logo-wrap">
+  <img class="site-logo" src="assets/ui/logo-black.png" alt="Piia Nook 로고" />
+</div>
+      <h1>얌전(한척)(천방)지축 피아랑 노랑</h1>
+      <p class="sub">https://www.youtube.com/@piia_nook</p>
+
+      <!-- 도트 이미지 버튼 3개 -->
+      <div class="menu-grid">
+        <button class="img-btn" data-key="gallery" aria-label="두쫀쿠">
+          <img class="menu-img" src="assets/ui/menu-duzzonku.gif" alt="갤러리 메뉴" />
+        </button>
+
+        <button class="img-btn" data-key="shop" aria-label="연어도넛">
+          <img class="menu-img"  src="assets/ui/menu-poke.png" alt="굿즈 메뉴" />
+        </button>
+
+        <button class="img-btn" data-key="game" aria-label="녹차*팥*도넛">
+          <img class="menu-img"  src="assets/ui/menu-green.png" alt="미니게임 메뉴" />
+        </button>
+      </div>
+
+      <!-- 클릭 결과 표시 -->
+      <div id="resultBox" class="result-box">
+        <h2 id="resultTitle">메뉴 대기중</h2>
+        <p id="resultText">위 도트 버튼 3개 중 하나를 눌러봐.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
